@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    min-height: 100vh;       
+    background-color: #f0f2f5;
+    font-size: 17px;
+    
+}
+
+.box1 {
+background-color: plum;
+width: 450px;
+height: 350px;
+border-radius: 10px;
+padding-left: 100px;
+}
+
+.nama {
+    padding-top: 0px;
+}
+
+.umur {
+    padding: 20px;
+}
+
+.kelas {
+    padding: 10px;
+}
+
+.pilih {
+    padding: 10px;
+}
+
+.boxHasil {
+    padding-top: 20px;
+}
+
+.btn1 {
+    padding: 20px;
+}
+
+.h1 {
+    padding: 20px;
+}
